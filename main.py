@@ -1,8 +1,8 @@
-import IniciacaoCientifica_RoteamentoDeVeiculosCapacitados.read as read
+import read as read
 from class_struct import *
-from IniciacaoCientifica_RoteamentoDeVeiculosCapacitados.read import *
-from IniciacaoCientifica_RoteamentoDeVeiculosCapacitados.resolucoes import *
-from IniciacaoCientifica_RoteamentoDeVeiculosCapacitados.VRS import *
+from read import *
+from resolucoes import *
+from VRS import *
 
 def main():
     d = data(total_clientes=0, total_rotas=0, capacidades=None, capacidades_max=0, totDem=0, x=None, y=None, 

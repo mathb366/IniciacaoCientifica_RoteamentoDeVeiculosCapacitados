@@ -1,13 +1,13 @@
 from collections import deque
 from bitarray import bitarray
-from IniciacaoCientifica_RoteamentoDeVeiculosCapacitados.VRS import new_vrs
+from VRS import new_vrs
 from class_struct import data
-from IniciacaoCientifica_RoteamentoDeVeiculosCapacitados.selection_neighborhood import selection_sort
-from IniciacaoCientifica_RoteamentoDeVeiculosCapacitados.rotas import newRoute
-from IniciacaoCientifica_RoteamentoDeVeiculosCapacitados.rotas import check_route_cost
-from IniciacaoCientifica_RoteamentoDeVeiculosCapacitados.VRS import update_pred_succ
-from IniciacaoCientifica_RoteamentoDeVeiculosCapacitados.VRS import check_vrs_cost
-from IniciacaoCientifica_RoteamentoDeVeiculosCapacitados.VRS import *
+from selection_neighborhood import selection_sort
+from rotas import newRoute
+from rotas import check_route_cost
+from VRS import update_pred_succ
+from VRS import check_vrs_cost
+from VRS import *
 import numpy as np
 import random
 import time

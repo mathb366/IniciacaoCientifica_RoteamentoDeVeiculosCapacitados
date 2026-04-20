@@ -1,5 +1,5 @@
 from class_struct import vrs
-from IniciacaoCientifica_RoteamentoDeVeiculosCapacitados.rotas import *
+from rotas import *
 import copy
 
 

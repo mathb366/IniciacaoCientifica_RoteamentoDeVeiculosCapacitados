@@ -1,6 +1,6 @@
 import math
 from bitarray import bitarray
-from IniciacaoCientifica_RoteamentoDeVeiculosCapacitados.selection_neighborhood import createNeighborhood
+from selection_neighborhood import createNeighborhood
 
 def read(d):
     try:
